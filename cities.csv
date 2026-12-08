@@ -1,0 +1,501 @@
+city_name,Country,Continent,Population
+New York,United States,North America,8336817
+Los Angeles,United States,North America,3898747
+Chicago,United States,North America,2746388
+Houston,United States,North America,2304580
+Phoenix,United States,North America,1644409
+Philadelphia,United States,North America,1567258
+San Antonio,United States,North America,1472909
+San Diego,United States,North America,1386932
+Dallas,United States,North America,1304379
+San Jose,United States,North America,1013240
+Austin,United States,North America,974447
+Jacksonville,United States,North America,954150
+Fort Worth,United States,North America,935508
+Columbus,United States,North America,907971
+Charlotte,United States,North America,879709
+San Francisco,United States,North America,808437
+Indianapolis,United States,North America,882039
+Seattle,United States,North America,733919
+Denver,United States,North America,711463
+Washington,United States,North America,671803
+Boston,United States,North America,650706
+El Paso,United States,North America,678815
+Nashville,United States,North America,689447
+Oklahoma City,United States,North America,687725
+Las Vegas,United States,North America,646790
+Portland,United States,North America,641162
+Detroit,United States,North America,632464
+Memphis,United States,North America,628127
+Louisville,United States,North America,628594
+Milwaukee,United States,North America,569330
+Baltimore,United States,North America,576498
+Albuquerque,United States,North America,562599
+Tucson,United States,North America,543242
+Fresno,United States,North America,544510
+Sacramento,United States,North America,525041
+Kansas City,United States,North America,508394
+Mesa,United States,North America,509475
+Atlanta,United States,North America,496461
+Omaha,United States,North America,487455
+Colorado Springs,United States,North America,483956
+Raleigh,United States,North America,469124
+Virginia Beach,United States,North America,457672
+Miami,United States,North America,442241
+Minneapolis,United States,North America,425115
+Tulsa,United States,North America,411401
+Oakland,United States,North America,433731
+Cleveland,United States,North America,368006
+New Orleans,United States,North America,376971
+Tampa,United States,North America,387050
+Honolulu,United States,North America,345510
+Toronto,Canada,North America,2930000
+Montreal,Canada,North America,1780000
+Vancouver,Canada,North America,675218
+Calgary,Canada,North America,1239220
+Edmonton,Canada,North America,932546
+Ottawa,Canada,North America,934243
+Winnipeg,Canada,North America,705244
+Quebec City,Canada,North America,531902
+Hamilton,Canada,North America,536917
+Kitchener,Canada,North America,233222
+Mexico City,Mexico,North America,9209944
+Tijuana,Mexico,North America,1810845
+Ecatepec,Mexico,North America,1643623
+Guadalajara,Mexico,North America,1385621
+Puebla,Mexico,North America,1542232
+Juarez,Mexico,North America,1501851
+Leon,Mexico,North America,1579803
+Zapopan,Mexico,North America,1257547
+Monterrey,Mexico,North America,1142952
+Mexicali,Mexico,North America,854186
+Sao Paulo,Brazil,South America,12330000
+Rio de Janeiro,Brazil,South America,6748000
+Brasilia,Brazil,South America,3055149
+Salvador,Brazil,South America,2886698
+Fortaleza,Brazil,South America,2686612
+Belo Horizonte,Brazil,South America,2521564
+Manaus,Brazil,South America,2219580
+Curitiba,Brazil,South America,1948626
+Recife,Brazil,South America,1653461
+Goiania,Brazil,South America,1536097
+Belem,Brazil,South America,1499539
+Porto Alegre,Brazil,South America,1488252
+Guarulhos,Brazil,South America,1392121
+Campinas,Brazil,South America,1213792
+Sao Luis,Brazil,South America,1108975
+Buenos Aires,Argentina,South America,3075646
+Cordoba,Argentina,South America,1329604
+Rosario,Argentina,South America,1193605
+Mendoza,Argentina,South America,115041
+Tucuman,Argentina,South America,549163
+Bogota,Colombia,South America,7412565
+Medellin,Colombia,South America,2529403
+Cali,Colombia,South America,2227642
+Barranquilla,Colombia,South America,1206319
+Cartagena,Colombia,South America,914552
+Lima,Peru,South America,9674755
+Arequipa,Peru,South America,1008290
+Trujillo,Peru,South America,919900
+Santiago,Chile,South America,5614000
+Valparaiso,Chile,South America,296655
+Concepcion,Chile,South America,223574
+Caracas,Venezuela,South America,2245744
+Maracaibo,Venezuela,South America,1551539
+Valencia,Venezuela,South America,1484430
+Quito,Ecuador,South America,2011388
+Guayaquil,Ecuador,South America,2693891
+La Paz,Bolivia,South America,757184
+Santa Cruz,Bolivia,South America,1442396
+Asuncion,Paraguay,South America,521559
+Montevideo,Uruguay,South America,1319108
+Paramaribo,Suriname,South America,240924
+Georgetown,Guyana,South America,118363
+Cayenne,French Guiana,South America,60580
+Guatemala City,Guatemala,North America,923392
+San Jose,Costa Rica,North America,342188
+Panama City,Panama,North America,880691
+San Salvador,El Salvador,North America,316225
+Tegucigalpa,Honduras,North America,1259646
+Managua,Nicaragua,North America,1042835
+Havana,Cuba,North America,2130000
+Santo Domingo,Dominican Republic,North America,1111838
+Port-au-Prince,Haiti,North America,987310
+Kingston,Jamaica,North America,662426
+London,United Kingdom,Europe,8982000
+Birmingham,United Kingdom,Europe,1141816
+Glasgow,United Kingdom,Europe,635640
+Liverpool,United Kingdom,Europe,496784
+Manchester,United Kingdom,Europe,553230
+Leeds,United Kingdom,Europe,789194
+Edinburgh,United Kingdom,Europe,548000
+Bristol,United Kingdom,Europe,463400
+Sheffield,United Kingdom,Europe,584853
+Newcastle,United Kingdom,Europe,300196
+Paris,France,Europe,2161000
+Marseille,France,Europe,861635
+Lyon,France,Europe,513275
+Toulouse,France,Europe,479553
+Nice,France,Europe,340017
+Nantes,France,Europe,309346
+Strasbourg,France,Europe,280966
+Montpellier,France,Europe,285121
+Bordeaux,France,Europe,254436
+Lille,France,Europe,232741
+Berlin,Germany,Europe,3664000
+Hamburg,Germany,Europe,1841000
+Munich,Germany,Europe,1472000
+Cologne,Germany,Europe,1086000
+Frankfurt,Germany,Europe,753056
+Stuttgart,Germany,Europe,634830
+Dusseldorf,Germany,Europe,619294
+Dortmund,Germany,Europe,587433
+Essen,Germany,Europe,582444
+Leipzig,Germany,Europe,587857
+Bremen,Germany,Europe,569352
+Dresden,Germany,Europe,554649
+Hanover,Germany,Europe,538068
+Nuremberg,Germany,Europe,518365
+Duisburg,Germany,Europe,498590
+Madrid,Spain,Europe,3223000
+Barcelona,Spain,Europe,1620000
+Valencia,Spain,Europe,791413
+Seville,Spain,Europe,688711
+Zaragoza,Spain,Europe,666880
+Malaga,Spain,Europe,571026
+Murcia,Spain,Europe,447582
+Palma,Spain,Europe,409661
+Las Palmas,Spain,Europe,379925
+Bilbao,Spain,Europe,345821
+Rome,Italy,Europe,2873000
+Milan,Italy,Europe,1352000
+Naples,Italy,Europe,962003
+Turin,Italy,Europe,882523
+Palermo,Italy,Europe,673735
+Genoa,Italy,Europe,583601
+Bologna,Italy,Europe,390636
+Florence,Italy,Europe,382258
+Bari,Italy,Europe,324198
+Catania,Italy,Europe,313396
+Moscow,Russia,Europe,12506000
+Saint Petersburg,Russia,Europe,5351000
+Novosibirsk,Russia,Asia,1612833
+Yekaterinburg,Russia,Asia,1468833
+Nizhny Novgorod,Russia,Europe,1252232
+Kazan,Russia,Europe,1243500
+Chelyabinsk,Russia,Asia,1198858
+Omsk,Russia,Asia,1178391
+Samara,Russia,Europe,1156659
+Rostov-on-Don,Russia,Europe,1130305
+Amsterdam,Netherlands,Europe,821752
+Rotterdam,Netherlands,Europe,623652
+The Hague,Netherlands,Europe,514861
+Brussels,Belgium,Europe,1208542
+Antwerp,Belgium,Europe,523240
+Vienna,Austria,Europe,1888795
+Zurich,Switzerland,Europe,415367
+Geneva,Switzerland,Europe,201818
+Stockholm,Sweden,Europe,975551
+Gothenburg,Sweden,Europe,579281
+Oslo,Norway,Europe,634293
+Copenhagen,Denmark,Europe,602481
+Helsinki,Finland,Europe,631695
+Dublin,Ireland,Europe,544107
+Lisbon,Portugal,Europe,504718
+Porto,Portugal,Europe,214349
+Athens,Greece,Europe,664046
+Thessaloniki,Greece,Europe,315196
+Warsaw,Poland,Europe,1765000
+Krakow,Poland,Europe,766739
+Prague,Czech Republic,Europe,1309000
+Budapest,Hungary,Europe,1752000
+Bucharest,Romania,Europe,1883000
+Sofia,Bulgaria,Europe,1242211
+Belgrade,Serbia,Europe,1166763
+Zagreb,Croatia,Europe,790017
+Bratislava,Slovakia,Europe,424428
+Ljubljana,Slovenia,Europe,279631
+Kyiv,Ukraine,Europe,2884000
+Kharkiv,Ukraine,Europe,1419000
+Minsk,Belarus,Europe,1978000
+Tokyo,Japan,Asia,13960000
+Yokohama,Japan,Asia,3725000
+Osaka,Japan,Asia,2691000
+Nagoya,Japan,Asia,2296000
+Sapporo,Japan,Asia,1952000
+Fukuoka,Japan,Asia,1538000
+Kobe,Japan,Asia,1537000
+Kyoto,Japan,Asia,1475000
+Kawasaki,Japan,Asia,1475000
+Saitama,Japan,Asia,1263000
+Shanghai,China,Asia,24280000
+Beijing,China,Asia,21540000
+Guangzhou,China,Asia,13080000
+Shenzhen,China,Asia,11910000
+Tianjin,China,Asia,11560000
+Wuhan,China,Asia,10610000
+Dongguan,China,Asia,8220000
+Chengdu,China,Asia,8130000
+Chongqing,China,Asia,7990000
+Nanjing,China,Asia,7260000
+Xi'an,China,Asia,6220000
+Hangzhou,China,Asia,5840000
+Shenyang,China,Asia,5710000
+Harbin,China,Asia,5170000
+Suzhou,China,Asia,4084000
+Mumbai,India,Asia,12442373
+Delhi,India,Asia,11034555
+Bangalore,India,Asia,8443675
+Hyderabad,India,Asia,6731790
+Ahmedabad,India,Asia,5577940
+Chennai,India,Asia,4646732
+Kolkata,India,Asia,4496694
+Surat,India,Asia,4467797
+Pune,India,Asia,3124458
+Jaipur,India,Asia,3046163
+Lucknow,India,Asia,2817105
+Kanpur,India,Asia,2765348
+Nagpur,India,Asia,2405665
+Indore,India,Asia,1965821
+Thane,India,Asia,1841488
+Jakarta,Indonesia,Asia,10560000
+Surabaya,Indonesia,Asia,2874314
+Bandung,Indonesia,Asia,2444160
+Medan,Indonesia,Asia,2239140
+Bekasi,Indonesia,Asia,2543680
+Seoul,South Korea,Asia,9776000
+Busan,South Korea,Asia,3429000
+Incheon,South Korea,Asia,2943000
+Daegu,South Korea,Asia,2461000
+Daejeon,South Korea,Asia,1477000
+Karachi,Pakistan,Asia,14910000
+Lahore,Pakistan,Asia,11130000
+Faisalabad,Pakistan,Asia,3203846
+Rawalpindi,Pakistan,Asia,2098589
+Gujranwala,Pakistan,Asia,2027001
+Manila,Philippines,Asia,1780000
+Quezon City,Philippines,Asia,2936116
+Davao City,Philippines,Asia,1632991
+Caloocan,Philippines,Asia,1583978
+Cebu City,Philippines,Asia,922611
+Ho Chi Minh City,Vietnam,Asia,8993000
+Hanoi,Vietnam,Asia,8054000
+Da Nang,Vietnam,Asia,1231000
+Hai Phong,Vietnam,Asia,2029000
+Can Tho,Vietnam,Asia,1569000
+Bangkok,Thailand,Asia,8305218
+Nonthaburi,Thailand,Asia,256700
+Chiang Mai,Thailand,Asia,127240
+Kuala Lumpur,Malaysia,Asia,1808000
+George Town,Malaysia,Asia,708127
+Johor Bahru,Malaysia,Asia,497067
+Singapore,Singapore,Asia,5686000
+Tehran,Iran,Asia,8694000
+Mashhad,Iran,Asia,3001184
+Isfahan,Iran,Asia,1961260
+Tabriz,Iran,Asia,1558693
+Shiraz,Iran,Asia,1565572
+Baghdad,Iraq,Asia,8126000
+Mosul,Iraq,Asia,1683000
+Basra,Iraq,Asia,1341000
+Riyadh,Saudi Arabia,Asia,7676000
+Jeddah,Saudi Arabia,Asia,4697000
+Mecca,Saudi Arabia,Asia,2042000
+Medina,Saudi Arabia,Asia,1181000
+Dammam,Saudi Arabia,Asia,1253000
+Dubai,United Arab Emirates,Asia,3331000
+Abu Dhabi,United Arab Emirates,Asia,1483000
+Sharjah,United Arab Emirates,Asia,1276000
+Amman,Jordan,Asia,4007000
+Zarqa,Jordan,Asia,635160
+Irbid,Jordan,Asia,502189
+Beirut,Lebanon,Asia,361366
+Damascus,Syria,Asia,2079000
+Aleppo,Syria,Asia,1850000
+Tel Aviv,Israel,Asia,460613
+Jerusalem,Israel,Asia,936425
+Kuwait City,Kuwait,Asia,2989000
+Doha,Qatar,Asia,1186000
+Muscat,Oman,Asia,1560000
+Sana'a,Yemen,Asia,2957000
+Aden,Yemen,Asia,862000
+Istanbul,Turkey,Europe,15460000
+Ankara,Turkey,Asia,5663000
+Izmir,Turkey,Asia,4367000
+Bursa,Turkey,Asia,3102000
+Antalya,Turkey,Asia,2548000
+Adana,Turkey,Asia,2259000
+Gaziantep,Turkey,Asia,2101000
+Konya,Turkey,Asia,2232000
+Mersin,Turkey,Asia,1868000
+Diyarbakir,Turkey,Asia,1783000
+Baku,Azerbaijan,Asia,2239500
+Tbilisi,Georgia,Asia,1101000
+Yerevan,Armenia,Asia,1060138
+Cairo,Egypt,Africa,9540000
+Alexandria,Egypt,Africa,5200000
+Giza,Egypt,Africa,4872448
+Shubra El Kheima,Egypt,Africa,1165585
+Port Said,Egypt,Africa,751073
+Lagos,Nigeria,Africa,14860000
+Kano,Nigeria,Africa,3931000
+Ibadan,Nigeria,Africa,3649000
+Kaduna,Nigeria,Africa,1133000
+Port Harcourt,Nigeria,Africa,3171000
+Kinshasa,DR Congo,Africa,15630000
+Lubumbashi,DR Congo,Africa,2584000
+Mbuji-Mayi,DR Congo,Africa,2525000
+Johannesburg,South Africa,Africa,4434827
+Cape Town,South Africa,Africa,433688
+Durban,South Africa,Africa,595061
+Pretoria,South Africa,Africa,741651
+Port Elizabeth,South Africa,Africa,312392
+Nairobi,Kenya,Africa,4397000
+Mombasa,Kenya,Africa,1208000
+Addis Ababa,Ethiopia,Africa,3384569
+Dar es Salaam,Tanzania,Africa,6400000
+Mwanza,Tanzania,Africa,1120000
+Khartoum,Sudan,Africa,5274321
+Omdurman,Sudan,Africa,2805312
+Casablanca,Morocco,Africa,3360000
+Rabat,Morocco,Africa,577827
+Fes,Morocco,Africa,1112072
+Marrakesh,Morocco,Africa,928850
+Tangier,Morocco,Africa,947952
+Algiers,Algeria,Africa,3415811
+Oran,Algeria,Africa,856990
+Tunis,Tunisia,Africa,1056247
+Tripoli,Libya,Africa,1150989
+Benghazi,Libya,Africa,650629
+Accra,Ghana,Africa,2280000
+Kumasi,Ghana,Africa,2069350
+Abidjan,Ivory Coast,Africa,4395243
+Dakar,Senegal,Africa,1146053
+Luanda,Angola,Africa,8165000
+Maputo,Mozambique,Africa,1101170
+Harare,Zimbabwe,Africa,1606000
+Antananarivo,Madagascar,Africa,1274225
+Lusaka,Zambia,Africa,1747152
+Sydney,Australia,Oceania,5312000
+Melbourne,Australia,Oceania,5078000
+Brisbane,Australia,Oceania,2514000
+Perth,Australia,Oceania,2059405
+Adelaide,Australia,Oceania,1345777
+Gold Coast,Australia,Oceania,679127
+Newcastle,Australia,Oceania,322278
+Canberra,Australia,Oceania,426704
+Auckland,New Zealand,Oceania,1657000
+Wellington,New Zealand,Oceania,212700
+Christchurch,New Zealand,Oceania,377200
+Port Moresby,Papua New Guinea,Oceania,364125
+Suva,Fiji,Oceania,85691
+Austin,United States,North America,961855
+Fort Worth,United States,North America,918915
+Sacramento,United States,North America,524943
+Long Beach,United States,North America,466742
+Oakland,United States,North America,440646
+Arlington,United States,North America,394266
+Newark,United States,North America,311549
+Pittsburgh,United States,North America,302971
+St. Louis,United States,North America,301578
+Cincinnati,United States,North America,309317
+Orlando,United States,North America,307573
+Coventry,United Kingdom,Europe,316915
+Leicester,United Kingdom,Europe,329839
+Belfast,United Kingdom,Europe,341877
+Bordeaux,France,Europe,257068
+Genoa,Italy,Europe,574319
+Bologna,Italy,Europe,394843
+Florence,Italy,Europe,372038
+Venice,Italy,Europe,258685
+Stuttgart,Germany,Europe,630305
+Dusseldorf,Germany,Europe,620523
+Leipzig,Germany,Europe,597493
+Dresden,Germany,Europe,556227
+Hanover,Germany,Europe,534049
+Nuremberg,Germany,Europe,515543
+Antwerp,Belgium,Europe,529247
+Ghent,Belgium,Europe,263927
+Rotterdam,Netherlands,Europe,651157
+Utrecht,Netherlands,Europe,359370
+Sendai,Japan,Asia,1060000
+Hiroshima,Japan,Asia,1199000
+Kitakyushu,Japan,Asia,940000
+Chiba,Japan,Asia,979000
+Sakai,Japan,Asia,826000
+Niigata,Japan,Asia,798000
+Shizuoka,Japan,Asia,690000
+Okayama,Japan,Asia,720000
+Changsha,China,Asia,7044000
+Zhengzhou,China,Asia,6406000
+Shenyang,China,Asia,6250000
+Ji'nan,China,Asia,5910000
+Hefei,China,Asia,5055000
+Fuzhou,China,Asia,3965000
+Harbin,China,Asia,4950000
+Shijiazhuang,China,Asia,4310000
+Wenzhou,China,Asia,3600000
+Nanning,China,Asia,3550000
+Patna,India,Asia,1684222
+Vadodara,India,Asia,1602424
+Ghaziabad,India,Asia,1648643
+Ludhiana,India,Asia,1618879
+Agra,India,Asia,1585704
+Nashik,India,Asia,1486053
+Faridabad,India,Asia,1414050
+Meerut,India,Asia,1305429
+Rajkot,India,Asia,1286678
+Kalyan,India,Asia,1247327
+La Plata,Argentina,South America,740369
+Mar del Plata,Argentina,South America,593337
+Salta,Argentina,South America,520683
+Santa Fe,Argentina,South America,391131
+Cucuta,Colombia,South America,711715
+Bucaramanga,Colombia,South America,581130
+Ibaque,Colombia,South America,497405
+Soledad,Colombia,South America,455796
+Callao,Peru,South America,994494
+Chiclayo,Peru,South America,552508
+Piura,Peru,South America,473025
+Chimbote,Peru,South America,371012
+Mansoura,Egypt,Africa,548259
+Tanta,Egypt,Africa,508797
+Asyut,Egypt,Africa,462061
+Ismaillia,Egypt,Africa,386372
+Benin City,Nigeria,Africa,1780000
+Chitungwiza,Zimbabwe,Africa,365026
+Bulawayo,Zimbabwe,Africa,653337
+Sousse,Tunisia,Africa,271428
+Sfax,Tunisia,Africa,330440
+Gabes,Tunisia,Africa,130984
+Metropolis Zone 1,Canada,North America,176225
+Metropolis Zone 2,United Kingdom,Europe,406787
+Metropolis Zone 3,France,Europe,296316
+Metropolis Zone 4,Canada,North America,721858
+Metropolis Zone 5,Canada,North America,769176
+Metropolis Zone 6,China,Asia,183326
+Metropolis Zone 7,United States,North America,248246
+Metropolis Zone 8,France,Europe,393962
+Metropolis Zone 9,Brazil,South America,781262
+Metropolis Zone 10,United States,North America,738508
+Metropolis Zone 11,France,Europe,831453
+Metropolis Zone 12,Brazil,South America,589898
+Metropolis Zone 13,France,Europe,621029
+Metropolis Zone 14,Australia,Oceania,441704
+Metropolis Zone 15,United States,North America,317414
+Metropolis Zone 16,China,Asia,506778
+Metropolis Zone 17,United Kingdom,Europe,313032
+Metropolis Zone 18,France,Europe,502944
+Metropolis Zone 19,Canada,North America,247251
+Metropolis Zone 20,China,Asia,251414
+Metropolis Zone 21,Japan,Asia,510663
+Metropolis Zone 22,Australia,Oceania,427370
+Metropolis Zone 23,United States,North America,631741
+Metropolis Zone 24,Brazil,South America,280889
+Metropolis Zone 25,China,Asia,232627
+Metropolis Zone 26,Brazil,South America,457419
+Metropolis Zone 27,Australia,Oceania,529201
+Metropolis Zone 28,Australia,Oceania,351629
+Metropolis Zone 29,Canada,North America,198050
+Metropolis Zone 30,France,Europe,453445
+Metropolis Zone 31,Canada,North America,394098

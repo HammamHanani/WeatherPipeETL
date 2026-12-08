@@ -1,0 +1,60 @@
+2026-06-06 16:02:22,069 [INFO] 📖 Reading target data source from 'cities.csv'...
+2026-06-06 16:02:22,073 [INFO] 🎯 Target Acquired: Processing a limited cohort of 20 cities.
+2026-06-06 16:02:22,073 [INFO] ------------------------------------------------------------
+2026-06-06 16:02:22,571 [INFO] 🎉 Successfully fetched data for New York!
+2026-06-06 16:02:24,017 [INFO] 🎉 Successfully fetched data for Los Angeles!
+2026-06-06 16:02:25,462 [INFO] 🎉 Successfully fetched data for Chicago!
+2026-06-06 16:02:26,930 [INFO] 🎉 Successfully fetched data for Houston!
+2026-06-06 16:02:28,394 [INFO] 🎉 Successfully fetched data for Phoenix!
+2026-06-06 16:02:29,869 [INFO] 🎉 Successfully fetched data for Philadelphia!
+2026-06-06 16:02:31,359 [INFO] 🎉 Successfully fetched data for San Antonio!
+2026-06-06 16:02:32,813 [INFO] 🎉 Successfully fetched data for San Diego!
+2026-06-06 16:02:34,259 [INFO] 🎉 Successfully fetched data for Dallas!
+2026-06-06 16:02:35,712 [INFO] 🎉 Successfully fetched data for San Jose!
+2026-06-06 16:02:37,161 [INFO] 🎉 Successfully fetched data for Austin!
+2026-06-06 16:02:38,610 [INFO] 🎉 Successfully fetched data for Jacksonville!
+2026-06-06 16:02:40,103 [INFO] 🎉 Successfully fetched data for Fort Worth!
+2026-06-06 16:02:41,622 [INFO] 🎉 Successfully fetched data for Columbus!
+2026-06-06 16:02:43,203 [INFO] 🎉 Successfully fetched data for Charlotte!
+2026-06-06 16:02:44,791 [INFO] 🎉 Successfully fetched data for San Francisco!
+2026-06-06 16:02:46,340 [INFO] 🎉 Successfully fetched data for Indianapolis!
+2026-06-06 16:02:47,884 [INFO] 🎉 Successfully fetched data for Seattle!
+2026-06-06 16:02:49,426 [INFO] 🎉 Successfully fetched data for Denver!
+2026-06-06 16:02:51,074 [INFO] 🎉 Successfully fetched data for Washington!
+2026-06-06 16:02:52,077 [INFO] --- Extraction Step Complete ---
+2026-06-06 16:02:52,077 [INFO] 🔄 Starting the Transformation Layer...
+2026-06-06 16:02:52,086 [INFO] 🎉 Transformation complete! Shaped 20 rows and 10 columns.
+2026-06-06 16:02:52,086 [INFO] 📥 Starting the Load Layer (Target: weather_pipeline.db)...
+2026-06-06 16:02:52,108 [INFO] 🎉 SUCCESS: Loaded 20 rows into SQL table 'current_weather'!
+2026-06-06 16:02:52,109 [INFO] 🔌 Database connection closed cleanly.
+2026-06-06 16:02:52,109 [INFO] 🏁 PIPELINE EXECUTION COMPLETE! Data is secured in your base database.
+2026-06-06 16:16:34,576 [INFO] 📖 Reading target data source from 'cities.csv'...
+2026-06-06 16:16:34,580 [INFO] 🎯 Target Acquired: Processing a limited cohort of 20 cities.
+2026-06-06 16:16:34,580 [INFO] ------------------------------------------------------------
+2026-06-06 16:16:35,052 [INFO] 🎉 Successfully fetched data for New York!
+2026-06-06 16:16:36,518 [INFO] 🎉 Successfully fetched data for Los Angeles!
+2026-06-06 16:16:37,975 [INFO] 🎉 Successfully fetched data for Chicago!
+2026-06-06 16:16:39,467 [INFO] 🎉 Successfully fetched data for Houston!
+2026-06-06 16:16:40,964 [INFO] 🎉 Successfully fetched data for Phoenix!
+2026-06-06 16:16:42,442 [INFO] 🎉 Successfully fetched data for Philadelphia!
+2026-06-06 16:16:43,962 [INFO] 🎉 Successfully fetched data for San Antonio!
+2026-06-06 16:16:45,422 [INFO] 🎉 Successfully fetched data for San Diego!
+2026-06-06 16:16:46,888 [INFO] 🎉 Successfully fetched data for Dallas!
+2026-06-06 16:16:48,358 [INFO] 🎉 Successfully fetched data for San Jose!
+2026-06-06 16:16:49,810 [INFO] 🎉 Successfully fetched data for Austin!
+2026-06-06 16:16:51,279 [INFO] 🎉 Successfully fetched data for Jacksonville!
+2026-06-06 16:16:52,744 [INFO] 🎉 Successfully fetched data for Fort Worth!
+2026-06-06 16:16:54,203 [INFO] 🎉 Successfully fetched data for Columbus!
+2026-06-06 16:16:55,681 [INFO] 🎉 Successfully fetched data for Charlotte!
+2026-06-06 16:16:57,151 [INFO] 🎉 Successfully fetched data for San Francisco!
+2026-06-06 16:16:58,603 [INFO] 🎉 Successfully fetched data for Indianapolis!
+2026-06-06 16:17:00,069 [INFO] 🎉 Successfully fetched data for Seattle!
+2026-06-06 16:17:01,536 [INFO] 🎉 Successfully fetched data for Denver!
+2026-06-06 16:17:03,049 [INFO] 🎉 Successfully fetched data for Washington!
+2026-06-06 16:17:04,051 [INFO] --- Extraction Step Complete ---
+2026-06-06 16:17:04,051 [INFO] 🔄 Starting the Transformation Layer...
+2026-06-06 16:17:04,056 [INFO] 🎉 Transformation complete! Shaped 20 rows and 10 columns.
+2026-06-06 16:17:04,056 [INFO] 📥 Starting the Load Layer (Target: weather_pipeline.db)...
+2026-06-06 16:17:04,076 [INFO] 🎉 SUCCESS: Loaded 20 rows into SQL table 'current_weather'!
+2026-06-06 16:17:04,076 [INFO] 🔌 Database connection closed cleanly.
+2026-06-06 16:17:04,078 [INFO] 🏁 PIPELINE EXECUTION COMPLETE! Data is secured in your base database.
